@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RoastMyFace — Get Roasted by AI 🔥</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Upload your photo. Get destroyed. RoastMyFace uses AI to deliver savage, hilarious roasts that'll make you question all your life choices.">
+    <meta name="keywords" content="AI roast, photo roast, funny roast, roast me, AI comedy, face roast">
+    <meta name="author" content="RoastMyFace">
+    
+    <!-- Open Graph / Social -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://roastmyface.ai/">
+    <meta property="og:title" content="RoastMyFace — Get Roasted by AI 🔥">
+    <meta property="og:description" content="Upload your photo. Get destroyed. The AI has no chill.">
+    <meta property="og:image" content="https://roastmyface.ai/assets/og-image.png">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:url" content="https://roastmyface.ai/">
+    <meta name="twitter:title" content="RoastMyFace — Get Roasted by AI 🔥">
+    <meta name="twitter:description" content="Upload your photo. Get destroyed. The AI has no chill.">
+    <meta name="twitter:image" content="https://roastmyface.ai/assets/og-image.png">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🔥</text></svg>">
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Animated Background -->
+    <div class="bg-gradient"></div>
+    <div class="bg-noise"></div>
+    
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">🔥</span>
+                <span class="logo-text">RoastMyFace</span>
+            </a>
+            <div class="nav-stats">
+                <span class="stats-counter">
+                    <span class="stats-number" id="roast-counter">1,247,893</span>
+                    <span class="stats-label">faces roasted</span>
+                </span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                <span>AI-Powered Roasts</span>
+            </div>
+            <h1 class="hero-title">
+                <span class="title-gradient">Get Roasted</span>
+                <span class="title-white">by AI</span>
+                <span class="title-emoji">🔥</span>
+            </h1>
+            <p class="hero-subtitle">
+                Upload your photo. Get destroyed. Our AI has no chill and zero mercy.
+                <span class="subtitle-warning">Warning: Your ego may not survive.</span>
+            </p>
+            <div class="hero-cta">
+                <button class="btn btn-primary btn-glow" id="start-roast-btn">
+                    <span>🎯 Roast Me</span>
+                </button>
+                <button class="btn btn-secondary" id="how-it-works-btn">
+                    <span>How it works</span>
+                </button>
+            </div>
+            <div class="social-proof">
+                <div class="avatars">
+                    <div class="avatar">😂</div>
+                    <div class="avatar">🤣</div>
+                    <div class="avatar">💀</div>
+                    <div class="avatar">😭</div>
+                    <div class="avatar">🔥</div>
+                </div>
+                <span class="proof-text">Join <strong>50,000+</strong> people getting roasted daily</span>
+            </div>
+        </div>
+        <div class="hero-visual">
+            <div class="floating-cards">
+                <div class="roast-preview-card card-1">
+                    <div class="preview-emoji">😬</div>
+                    <p>"Your hairline is retreating faster than my dad when he went to get milk"</p>
+                </div>
+                <div class="roast-preview-card card-2">
+                    <div class="preview-emoji">💀</div>
+                    <p>"You look like the 'before' picture in every makeover show"</p>
+                </div>
+                <div class="roast-preview-card card-3">
+                    <div class="preview-emoji">🔥</div>
+                    <p>"Even your mirror practices self-care by looking away"</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Upload Section -->
+    <section class="upload-section" id="upload-section">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Ready to get destroyed?</h2>
+                <p class="section-subtitle">Drop your photo below and prepare for emotional damage</p>
+            </div>
+            
+            <div class="upload-wrapper">
+                <div class="upload-zone" id="upload-zone">
+                    <input type="file" id="file-input" accept="image/*" hidden>
+                    <div class="upload-content">
+                        <div class="upload-icon">
+                            <svg width="64" height="64" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
+                                <polyline points="17 8 12 3 7 8"/>
+                                <line x1="12" y1="3" x2="12" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3 class="upload-title">Drop your face here</h3>
+                        <p class="upload-subtitle">or click to select a photo</p>
+                        <span class="upload-formats">PNG, JPG, WEBP up to 10MB</span>
+                    </div>
+                    <div class="upload-hover-effect"></div>
+                </div>
+                
+                <!-- Preview State -->
+                <div class="preview-state hidden" id="preview-state">
+                    <div class="preview-image-wrapper">
+                        <img src="" alt="Your photo" id="preview-image">
+                        <button class="btn-remove" id="remove-image">×</button>
+                    </div>
+                    <button class="btn btn-primary btn-large btn-glow" id="generate-roast-btn">
+                        <span class="btn-icon">🔥</span>
+                        <span>Generate Roast</span>
+                    </button>
+                </div>
+                
+                <!-- Loading State -->
+                <div class="loading-state hidden" id="loading-state">
+                    <div class="loader">
+                        <div class="loader-flames">
+                            <span>🔥</span><span>🔥</span><span>🔥</span>
+                        </div>
+                        <p class="loader-text" id="loader-text">Analyzing your face...</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Result Section -->
+    <section class="result-section hidden" id="result-section">
+        <div class="container">
+            <!-- Confetti Container -->
+            <div class="confetti-container" id="confetti-container"></div>
+            
+            <div class="result-card" id="result-card">
+                <div class="result-header">
+                    <span class="result-badge">🔥 ROASTED</span>
+                </div>
+                <div class="result-content">
+                    <div class="result-image-wrapper">
+                        <img src="" alt="Roasted" id="result-image">
+                        <div class="image-overlay">
+                            <span>💀</span>
+                        </div>
+                    </div>
+                    <div class="result-roast">
+                        <p class="roast-text" id="roast-text"></p>
+                        <div class="roast-rating">
+                            <span class="rating-label">Savagery Level:</span>
+                            <div class="rating-flames" id="rating-flames">
+                                <span>🔥</span><span>🔥</span><span>🔥</span><span>🔥</span><span>🔥</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="result-actions">
+                    <button class="btn btn-share btn-twitter" id="share-twitter">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+                        <span>Share on X</span>
+                    </button>
+                    <button class="btn btn-share btn-copy" id="copy-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                        <span>Copy Link</span>
+                    </button>
+                    <button class="btn btn-share btn-download" id="download-image">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+                        <span>Download</span>
+                    </button>
+                </div>
+                <div class="result-cta">
+                    <button class="btn btn-primary" id="roast-again-btn">
+                        <span>🔄 Roast Again</span>
+                    </button>
+                    <button class="btn btn-secondary" id="roast-friend-btn">
+                        <span>🎯 Roast a Friend</span>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Referral Section -->
+    <section class="referral-section" id="referral-section">
+        <div class="container">
+            <div class="referral-card glass-card">
+                <div class="referral-content">
+                    <h2 class="referral-title">🎯 Roast a Friend</h2>
+                    <p class="referral-subtitle">Share the pain. Send this to someone who needs their ego checked.</p>
+                    <div class="referral-input-wrapper">
+                        <input type="text" class="referral-input" id="referral-link" value="https://roastmyface.ai/?ref=abc123" readonly>
+                        <button class="btn btn-primary" id="copy-referral">Copy</button>
+                    </div>
+                    <div class="referral-stats">
+                        <div class="referral-stat">
+                            <span class="stat-value" id="referral-count">0</span>
+                            <span class="stat-label">Friends Roasted</span>
+                        </div>
+                        <div class="referral-stat">
+                            <span class="stat-value" id="referral-clicks">0</span>
+                            <span class="stat-label">Link Clicks</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Waitlist Section -->
+    <section class="waitlist-section" id="waitlist-section">
+        <div class="container">
+            <div class="waitlist-card">
+                <div class="waitlist-content">
+                    <span class="waitlist-badge">🚀 Coming Soon</span>
+                    <h2 class="waitlist-title">RoastMyFace Pro</h2>
+                    <p class="waitlist-subtitle">
+                        Custom roast styles • Video roasts • Celebrity voice roasts • API access
+                    </p>
+                    <form class="waitlist-form" id="waitlist-form">
+                        <div class="input-wrapper">
+                            <input type="email" class="waitlist-input" id="waitlist-email" placeholder="your@email.com" required>
+                            <button type="submit" class="btn btn-primary">
+                                <span>Join Waitlist</span>
+                            </button>
+                        </div>
+                        <p class="waitlist-privacy">No spam. Just roasts. Unsubscribe anytime.</p>
+                    </form>
+                    <div class="waitlist-success hidden" id="waitlist-success">
+                        <span class="success-icon">✅</span>
+                        <p>You're on the list! Get ready to be roasted professionally.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">🔥</span>
+                    <span class="logo-text">RoastMyFace</span>
+                </div>
+                <p class="footer-tagline">Making people cry since 2024</p>
+                <div class="footer-links">
+                    <a href="#" class="footer-link">Privacy</a>
+                    <a href="#" class="footer-link">Terms</a>
+                    <a href="https://twitter.com/roastmyface" class="footer-link">Twitter</a>
+                </div>
+                <p class="footer-copyright">© 2024 RoastMyFace. All roasts are AI-generated. Please don't sue us.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Toast Notification -->
+    <div class="toast hidden" id="toast">
+        <span class="toast-icon">✓</span>
+        <span class="toast-message" id="toast-message">Copied to clipboard!</span>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
